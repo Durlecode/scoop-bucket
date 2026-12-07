@@ -1,12 +1,12 @@
 {
-  "version": "0.5.1",
+  "version": "0.6.0",
   "description": "Headless read-only Git workspace CLI and stdio MCP server for Repo Observatory",
   "homepage": "https://github.com/Durlecode/repo-observatory",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Durlecode/repo-observatory/releases/download/v0.5.1/repo-observatory-cli-0.5.1-x86_64-pc-windows-msvc.zip",
-      "hash": "c2f485d2e419c3d0439d8b5e19cda5d86ebc4de5d2e2f5cb2f864af58d52066a"
+      "url": "https://github.com/Durlecode/repo-observatory/releases/download/v0.6.0/repo-observatory-cli-0.6.0-x86_64-pc-windows-msvc.zip",
+      "hash": "e3fc090cbdc0094ce7d6f79b6064eef66d326274acf076e0e551d35ad22e8b7c"
     }
   },
   "bin": "repo-observatory-cli.exe",
